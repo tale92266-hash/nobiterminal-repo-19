@@ -38,3 +38,17 @@ Size: 33443700
 MD5sum: 92b253ee0284318495e64cddbaa86aa1
 SHA1: 01b4170157e68cc4aa9b3d44965ecef34733ee69
 SHA256: 06c129d674b1f00b5d311cfe2f5e08674cfd355af40058e8115361da9ce5441e
+
+Package: hugo
+Architecture: aarch64
+Installed-Size: 67228
+Maintainer: @termux
+Version: 0.172.4-1
+Homepage: https://gohugo.io/
+Depends: libc++
+Description: A fast and flexible static site generator
+Filename: ./hugo_0.172.4-1_aarch64.deb
+Size: 14491544
+MD5sum: 0e1806f3046e87c83375f81236839eb5
+SHA1: 6c330a84b3e081b5aacf156d7f6a251c3c817cb6
+SHA256: 56db47712a9f247b2e605d9232708f01976beec07320e5c8ec11b0b6c66a6b1a
