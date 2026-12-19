@@ -1,0 +1,13 @@
+Package: forgejo
+Architecture: aarch64
+Installed-Size: 126080
+Maintainer: @termux
+Version: 17.0.4-1
+Homepage: https://forgejo.org/
+Depends: dash, git
+Description: Forgejo is a self-hosted lightweight software forge.
+Filename: ./forgejo_17.0.4-1_aarch64.deb
+Size: 34586388
+MD5sum: cb70f312a2edb4c41f4d7577ad1a02ba
+SHA1: 745438a08128ba7b1ce63a3b71cd825a3a3e87f6
+SHA256: 5d787bcececb3ae8ae18637dfb6a7d181484c35d6f0ace43875e467d44b8a3b9
