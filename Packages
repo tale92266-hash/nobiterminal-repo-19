@@ -11,3 +11,17 @@ Size: 34586388
 MD5sum: cb70f312a2edb4c41f4d7577ad1a02ba
 SHA1: 745438a08128ba7b1ce63a3b71cd825a3a3e87f6
 SHA256: 5d787bcececb3ae8ae18637dfb6a7d181484c35d6f0ace43875e467d44b8a3b9
+
+Package: gitea
+Architecture: aarch64
+Installed-Size: 127128
+Maintainer: @termux
+Version: 28.5.0-1
+Homepage: https://gitea.io
+Depends: dash, git
+Description: Git with a cup of tea, painless self-hosted git service
+Filename: ./gitea_28.5.0-1_aarch64.deb
+Size: 33443700
+MD5sum: 92b253ee0284318495e64cddbaa86aa1
+SHA1: 01b4170157e68cc4aa9b3d44965ecef34733ee69
+SHA256: 06c129d674b1f00b5d311cfe2f5e08674cfd355af40058e8115361da9ce5441e
