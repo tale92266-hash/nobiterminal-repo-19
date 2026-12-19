@@ -53,6 +53,20 @@ MD5sum: 0e1806f3046e87c83375f81236839eb5
 SHA1: 6c330a84b3e081b5aacf156d7f6a251c3c817cb6
 SHA256: 56db47712a9f247b2e605d9232708f01976beec07320e5c8ec11b0b6c66a6b1a
 
+Package: sing-box
+Architecture: aarch64
+Installed-Size: 46772
+Maintainer: kay9925@outlook.com
+Version: 1.14.10-1
+Homepage: https://sing-box.sagernet.org
+Depends: resolv-conf
+Description: The universal proxy platform
+Filename: ./sing-box_1.14.10-1_aarch64.deb
+Size: 10620580
+MD5sum: df7fb16b46dca4d709cec6361d569ce1
+SHA1: 6c665ea0043165ad181247c46ae9dfba1482f05a
+SHA256: 2d9bccce2e240cc5dbf0838917900f96a054d71084f8f27fb23ddf76431d7771
+
 Package: uv
 Architecture: aarch64
 Installed-Size: 35408
