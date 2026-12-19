@@ -238,3 +238,17 @@ Size: 10818112
 MD5sum: c9f59e704f59589ffa95f9ee6f238506
 SHA1: e5e48c346666f140c6ba48798bb5b888dad1b090
 SHA256: 5e46dcff4ae7a73d5dca7cfe21b3e828406b079faf63ddba58c5a8cc79e440b6
+
+Package: wasmedge
+Architecture: aarch64
+Installed-Size: 5116
+Maintainer: @termux
+Version: 0.19.0-1
+Homepage: https://wasmedge.org/
+Depends: fmt, libc++, libspdlog
+Description: A lightweight, high-performance, and extensible WebAssembly runtime
+Filename: ./wasmedge_0.19.0-1_aarch64.deb
+Size: 841584
+MD5sum: 1ae2629705930353e2a37ec2fa5fd92a
+SHA1: b071de037bd9f5eb670261278e8a14d8babd2a4a
+SHA256: e87c227f354e957c565b604179622bee4dcc1faac214796fd76db4f63a4c547f
