@@ -170,6 +170,150 @@ MD5sum: a620db121541b63994ba552dfe9057b8
 SHA1: 45bb4fb35b8f9b0e8bf3390bf9e2f13e0f49dc52
 SHA256: dd87dc846d52e5f92ec457e3dd7ee7f930b198f426f9440656eabc3a9561c6e4
 
+Package: php-apache-ldap
+Architecture: aarch64
+Installed-Size: 168
+Maintainer: @termux
+Version: 8.5.14-1
+Homepage: https://php.net
+Depends: openldap, php-apache, php (= 8.5.14-1)
+Description: LDAP module for PHP/Apache
+Filename: ./php-apache-ldap_8.5.14-1_aarch64.deb
+Size: 25964
+MD5sum: 8d3fd62f931f3ebe6333394cff3aefb8
+SHA1: e1451f94d38ca89ee6ccbf3f49d08e7c93d1dc63
+SHA256: 1b09354e2611d9fd6baa40abcbd810d39650174a47d63216b1e8b34291897bea
+
+Package: php-apache-pgsql
+Architecture: aarch64
+Installed-Size: 304
+Maintainer: @termux
+Version: 8.5.14-1
+Homepage: https://php.net
+Depends: php-apache, postgresql, php (= 8.5.14-1)
+Description: PostgreSQL modules for PHP/Apache
+Filename: ./php-apache-pgsql_8.5.14-1_aarch64.deb
+Size: 58284
+MD5sum: f20865a70f5e87321c6b45dfddaceacb
+SHA1: 9940dd932fcdc06b360d23b2fbe7495cc5844e1d
+SHA256: e7b4256b200b75dc7ed76edae3cc211139200edbca5fae66d8190aca7f0f7f5e
+
+Package: php-apache-sodium
+Architecture: aarch64
+Installed-Size: 168
+Maintainer: @termux
+Version: 8.5.14-1
+Homepage: https://php.net
+Depends: libsodium, php-apache, php (= 8.5.14-1)
+Description: Sodium module for PHP/Apache
+Filename: ./php-apache-sodium_8.5.14-1_aarch64.deb
+Size: 22248
+MD5sum: e71289ac359e9170b9c30439252f6aa1
+SHA1: 2ed76e1ecd0398e325676a59e84cfe97b3befe16
+SHA256: c9098b8f5eb7a82854dd23c4ab08c655dbb903a064adc220ea363c3e9b697934
+
+Package: php-apache
+Architecture: aarch64
+Installed-Size: 24400
+Maintainer: @termux
+Version: 8.5.14-1
+Homepage: https://php.net
+Depends: apache2, apr-util, php (= 8.5.14-1)
+Description: Apache 2.0 Handler module for PHP
+Filename: ./php-apache_8.5.14-1_aarch64.deb
+Size: 3702504
+MD5sum: 332361f55d2e54db9e6ef3b4909b5f8b
+SHA1: c5de2e6ceb1573a20035b66765fd34e643876578
+SHA256: e5f424879572062ceffb72acdf9910e9dde41d753e968d2488c7073132b1b36b
+
+Package: php-fpm
+Architecture: aarch64
+Installed-Size: 24452
+Maintainer: @termux
+Version: 8.5.14-1
+Homepage: https://php.net
+Depends: php (= 8.5.14-1)
+Breaks: php (<< 8.1.12)
+Replaces: php (<< 8.1.12)
+Description: FastCGI Process Manager for PHP
+Filename: ./php-fpm_8.5.14-1_aarch64.deb
+Size: 3758232
+MD5sum: 3a841f9809997db40460448690048054
+SHA1: f848a400a2ed154ab016ce448d9224fa817e5e6a
+SHA256: e48492d9f4c7844f90ff0262f9fd814686bb3b8532f0ad9177f54e5ee005452a
+
+Package: php-gd
+Architecture: aarch64
+Installed-Size: 168
+Maintainer: @termux
+Version: 8.5.14-1
+Homepage: https://php.net
+Depends: libgd, php (= 8.5.14-1)
+Description: gd module for PHP
+Filename: ./php-gd_8.5.14-1_aarch64.deb
+Size: 30740
+MD5sum: ded093a2c04b302e14ddcfb6dc182e6b
+SHA1: d9e53d84edeb3ecc5344185d48153199ec9d3eb8
+SHA256: 01dd1650c4c1f9880d5e5bf07f2b7d46b656fcdf88be6ab84ddb3f55d39ab2f4
+
+Package: php-ldap
+Architecture: aarch64
+Installed-Size: 136
+Maintainer: @termux
+Version: 8.5.14-1
+Homepage: https://php.net
+Depends: openldap, php (= 8.5.14-1)
+Description: LDAP module for PHP
+Filename: ./php-ldap_8.5.14-1_aarch64.deb
+Size: 25828
+MD5sum: f2d21e1d2318dde3bf4643a97c93f035
+SHA1: 315109b54f2580d05e09e048bf76ab83b666cba9
+SHA256: 160fedd2b5c0eb6fa678d2d82fab6f9f5172f7bfe58ce22dc8514acfbbb1b0ba
+
+Package: php-pgsql
+Architecture: aarch64
+Installed-Size: 260
+Maintainer: @termux
+Version: 8.5.14-1
+Homepage: https://php.net
+Depends: postgresql, php (= 8.5.14-1)
+Description: PostgreSQL modules for PHP
+Filename: ./php-pgsql_8.5.14-1_aarch64.deb
+Size: 58136
+MD5sum: eb539e8fdd3899d142f2da9fbf8dde03
+SHA1: 75c2244ee691f34caee9f7bc707b0d11184e5540
+SHA256: 59e64a0c23f8c86fb4b439aeec728d4d35ea4b1684b3c40d59dd8d69e8303f03
+
+Package: php-sodium
+Architecture: aarch64
+Installed-Size: 144
+Maintainer: @termux
+Version: 8.5.14-1
+Homepage: https://php.net
+Depends: libsodium, php (= 8.5.14-1)
+Description: Sodium module for PHP
+Filename: ./php-sodium_8.5.14-1_aarch64.deb
+Size: 22096
+MD5sum: 959d9b7ebc9ee7456d7ab62cf3e98430
+SHA1: 2a1abdbbb6d9695425627e2983619b1dd71f8924
+SHA256: 5bb19b9ac208cb0f4f25c8225b4a68568392cc7e19f68d92688bfb816b271aab
+
+Package: php
+Architecture: aarch64
+Installed-Size: 82340
+Maintainer: @termux
+Version: 8.5.14-1
+Homepage: https://php.net
+Depends: capstone, libandroid-glob, libandroid-support, libbz2, libc++, libcurl, libffi, libgmp, libiconv, libicu, libresolv-wrapper, libsqlite, libxml2, libxslt, libzip, oniguruma, openssl, pcre2, readline, tidy, zlib
+Conflicts: php-mysql, php-dev
+Replaces: php-mysql, php-dev
+Description: Server-side, HTML-embedded scripting language
+Filename: ./php_8.5.14-1_aarch64.deb
+Size: 11985872
+MD5sum: 41153ec43532143b99b5735abe15e8c0
+SHA1: 3ba7d4f36cea9db5c86c0dbf44fa2b1279db6e20
+SHA256: d0ac7221942dfba87354e8f89375268a17ffbc9d07cd7dd45536e538064312f2
+
 Package: sing-box
 Architecture: aarch64
 Installed-Size: 46772
