@@ -12,6 +12,19 @@ MD5sum: 907c6c480fcc695a914f88992d08cdde
 SHA1: 466a7c2c15f9365af1ea85c23ef9c3094674edbb
 SHA256: b9a22439352c87bf30097d84081984702d02f017f6752046c87d27e649011b8b
 
+Package: fastfetch
+Architecture: aarch64
+Installed-Size: 3720
+Maintainer: @termux
+Version: 2.73.1-1
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Description: A maintained, feature-rich and performance oriented, neofetch like system information tool
+Filename: ./fastfetch_2.73.1-1_aarch64.deb
+Size: 658812
+MD5sum: 2c19575973d33fbe6fc51403e18d74fa
+SHA1: 4ee732125990312fa2044b49b7f6b33a1d42f6da
+SHA256: 6e2578d3231e5dc71c8a9e8d2961aed7e2dabd4331cc3b2963b2538c764bc0a7
+
 Package: flyctl
 Architecture: aarch64
 Installed-Size: 83148
