@@ -140,6 +140,20 @@ MD5sum: 31944e65ba4cabeed5c76211836b0cd6
 SHA1: 097552c68ce615cbeb26f05985be5f7e8fdb17e1
 SHA256: 63dc66fc9c651582b5aa83af06718649516863f101afce7d7abf1f9eb82ae5bf
 
+Package: marksman
+Architecture: aarch64
+Installed-Size: 19696
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2026.12.18-1
+Homepage: https://github.com/artempyanykh/marksman
+Depends: dotnet-host, dotnet-runtime-10.0
+Description: LSP language server for editing Markdown files
+Filename: ./marksman_2026.12.18-1_aarch64.deb
+Size: 4637656
+MD5sum: 245c7e6e9d05b1039c9b81879be565b3
+SHA1: 43eea578e74b990f677bef243cb4eee23899a7cd
+SHA256: aeee26bf08ff8f9b22effbdb28c39e4d5511b14bf8bdb18fad2cb55ba33cf8d1
+
 Package: mycli
 Architecture: aarch64
 Installed-Size: 2868
