@@ -140,6 +140,21 @@ MD5sum: 31944e65ba4cabeed5c76211836b0cd6
 SHA1: 097552c68ce615cbeb26f05985be5f7e8fdb17e1
 SHA256: 63dc66fc9c651582b5aa83af06718649516863f101afce7d7abf1f9eb82ae5bf
 
+Package: mycli
+Architecture: aarch64
+Installed-Size: 2868
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.33.3-1
+Homepage: https://mycli.net
+Depends: python, python-pip, python-cryptography, python-pycryptodomex
+Recommends: fzf
+Description: CLI for MySQL/MariaDB with auto-completion and syntax highlighting
+Filename: ./mycli_2.33.3-1_aarch64.deb
+Size: 343076
+MD5sum: ee46a2aadd10f924aa68973d920e098b
+SHA1: f148c1449006f31eb7cc03ebf119d78f76c56348
+SHA256: 5b79eafe64cb82a5e3c70405f09fb6ceb86b55a91eff3db294147f271c7f760c
+
 Package: ollama-backend-vulkan
 Architecture: aarch64
 Installed-Size: 9892
