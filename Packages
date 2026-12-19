@@ -1,3 +1,16 @@
+Package: flyctl
+Architecture: aarch64
+Installed-Size: 83148
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 0.5.38-1
+Homepage: https://fly.io
+Description: Command line tools for fly.io services
+Filename: ./flyctl_0.5.38-1_aarch64.deb
+Size: 18433104
+MD5sum: 1a61c2b6e9f2a9045c12433d3cb632df
+SHA1: c546f9e6137525fec00282bb7285529fc006e8c0
+SHA256: 5a95ff7baaebc587a5fe64d9d34b00bfef68664887fe5f0f533b27fc440306a2
+
 Package: forgejo
 Architecture: aarch64
 Installed-Size: 126080
