@@ -39,6 +39,19 @@ MD5sum: cb70f312a2edb4c41f4d7577ad1a02ba
 SHA1: 745438a08128ba7b1ce63a3b71cd825a3a3e87f6
 SHA256: 5d787bcececb3ae8ae18637dfb6a7d181484c35d6f0ace43875e467d44b8a3b9
 
+Package: fresh-editor
+Architecture: aarch64
+Installed-Size: 62260
+Maintainer: @termux
+Version: 0.5.13-1
+Homepage: https://getfresh.dev/
+Description: Text editor for your terminal: easy, powerful and fast
+Filename: ./fresh-editor_0.5.13-1_aarch64.deb
+Size: 16451044
+MD5sum: e909442ea8729b8f70a336d8c24afd84
+SHA1: 56c6d3cb891f074f8123af052842aa4fb7a12212
+SHA256: 121426cd2a85a52702e7a2701a77e7668ba18dd7d02ddbb43387d36acc33bffe
+
 Package: gitea
 Architecture: aarch64
 Installed-Size: 127128
