@@ -1,3 +1,17 @@
+Package: atuin
+Architecture: aarch64
+Installed-Size: 65592
+Maintainer: @termux
+Version: 18.29.0-1
+Homepage: https://atuin.sh/
+Depends: openssl
+Description: Magical shell history
+Filename: ./atuin_18.29.0-1_aarch64.deb
+Size: 16423424
+MD5sum: 907c6c480fcc695a914f88992d08cdde
+SHA1: 466a7c2c15f9365af1ea85c23ef9c3094674edbb
+SHA256: b9a22439352c87bf30097d84081984702d02f017f6752046c87d27e649011b8b
+
 Package: flyctl
 Architecture: aarch64
 Installed-Size: 83148
