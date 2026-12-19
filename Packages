@@ -52,6 +52,22 @@ MD5sum: e909442ea8729b8f70a336d8c24afd84
 SHA1: 56c6d3cb891f074f8123af052842aa4fb7a12212
 SHA256: 121426cd2a85a52702e7a2701a77e7668ba18dd7d02ddbb43387d36acc33bffe
 
+Package: gdal
+Architecture: aarch64
+Installed-Size: 38800
+Maintainer: @termux
+Version: 3.13.4-3
+Homepage: https://gdal.org
+Breaks: gdal-dev
+Depends: cfitsio, giflib, imath, json-c, libc++, libcurl, libexpat, libfreexl, libgeos, libiconv, libjpeg-turbo, libjxl, liblzma, libpng, libspatialite, libsqlite, libwebp, libxml2, netcdf-c (>= 4.9.3), openexr, openjpeg, openssl, postgresql, proj, xerces-c, zlib, zstd
+Replaces: gdal-dev
+Description: A translator library for raster and vector geospatial data formats
+Filename: ./gdal_3.13.4-3_aarch64.deb
+Size: 9634116
+MD5sum: 9e07de6943253f068ba91121e42d8f52
+SHA1: 55434bfffa38aecd664011196f3d5480e5b469ff
+SHA256: 62c1e70014584f97e118a0eb27ebcb22f6c569cf81c7a361de27b8376b066497
+
 Package: gitea
 Architecture: aarch64
 Installed-Size: 127128
