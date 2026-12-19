@@ -66,6 +66,20 @@ MD5sum: 92b253ee0284318495e64cddbaa86aa1
 SHA1: 01b4170157e68cc4aa9b3d44965ecef34733ee69
 SHA256: 06c129d674b1f00b5d311cfe2f5e08674cfd355af40058e8115361da9ce5441e
 
+Package: hk
+Architecture: aarch64
+Installed-Size: 28436
+Maintainer: @termux
+Version: 2.18.0-1
+Homepage: https://hk.jdx.dev/
+Depends: git, zlib
+Description: A tool for managing git hooks
+Filename: ./hk_2.18.0-1_aarch64.deb
+Size: 7608924
+MD5sum: 525ec53d8511a77944c2864380127d20
+SHA1: ff85568f30914e0ae7c5826e61321d304351d927
+SHA256: ba984e4787a1afe235d03e3cee1cc3c44e95fb5d82d9669b3694efd5232c1a4a
+
 Package: hugo
 Architecture: aarch64
 Installed-Size: 67228
