@@ -110,6 +110,36 @@ MD5sum: 0e1806f3046e87c83375f81236839eb5
 SHA1: 6c330a84b3e081b5aacf156d7f6a251c3c817cb6
 SHA256: 56db47712a9f247b2e605d9232708f01976beec07320e5c8ec11b0b6c66a6b1a
 
+Package: libtsduck-static
+Architecture: aarch64
+Installed-Size: 54140
+Maintainer: @termux
+Version: 3.46.5001-1
+Homepage: https://tsduck.io/
+Depends: libtsduck (= 3.46.5001-1)
+Description: Static libraries for libtsduck
+Filename: ./libtsduck-static_3.46.5001-1_aarch64.deb
+Size: 5039644
+MD5sum: 521c9e34a989af362e5250c7dfcad3af
+SHA1: 1cfb535c0196c3c558e1a79a5a1931bfc253c225
+SHA256: b37d38fd94c08e444333c8c27f760d324fc345640cb3a7326d7a25f4427be13d
+
+Package: libtsduck
+Architecture: aarch64
+Installed-Size: 25848
+Maintainer: @termux
+Version: 3.46.5001-1
+Homepage: https://tsduck.io/
+Breaks: tsduck-plugins
+Depends: libandroid-glob, libc++, libcurl, libedit
+Replaces: tsduck-plugins
+Description: An extensible toolkit for MPEG transport streams
+Filename: ./libtsduck_3.46.5001-1_aarch64.deb
+Size: 4822040
+MD5sum: 31944e65ba4cabeed5c76211836b0cd6
+SHA1: 097552c68ce615cbeb26f05985be5f7e8fdb17e1
+SHA256: 63dc66fc9c651582b5aa83af06718649516863f101afce7d7abf1f9eb82ae5bf
+
 Package: sing-box
 Architecture: aarch64
 Installed-Size: 46772
@@ -123,6 +153,48 @@ Size: 10620580
 MD5sum: df7fb16b46dca4d709cec6361d569ce1
 SHA1: 6c665ea0043165ad181247c46ae9dfba1482f05a
 SHA256: 2d9bccce2e240cc5dbf0838917900f96a054d71084f8f27fb23ddf76431d7771
+
+Package: tsduck-java
+Architecture: aarch64
+Installed-Size: 48
+Maintainer: @termux
+Version: 3.46.5001-1
+Homepage: https://tsduck.io/
+Depends: openjdk-21, libtsduck (= 3.46.5001-1)
+Description: Java bindings for TSDuck
+Filename: ./tsduck-java_3.46.5001-1_aarch64.deb
+Size: 10096
+MD5sum: e9c7ffe6f09831585618bee3ec14bb2b
+SHA1: 06bf1921e1a73e00de774c4d9ffc50b21b8785ba
+SHA256: 3c70379c6b662e9fabef2a670616a140bf833943d97146c187c4c0433c58593c
+
+Package: tsduck-python
+Architecture: all
+Installed-Size: 112
+Maintainer: @termux
+Version: 3.46.5001-1
+Homepage: https://tsduck.io/
+Depends: python, libtsduck (= 3.46.5001-1)
+Description: Python bindings for TSDuck
+Filename: ./tsduck-python_3.46.5001-1_all.deb
+Size: 13480
+MD5sum: 8de4b822190484819cd1fa473bdf771c
+SHA1: 610cc030584de89e26f32b63c463faaf3bb19e9f
+SHA256: 05a3a31d49b0ac54f2b04c4cab9af23fec745fcb2416d1f9f56735b0aecadd8a
+
+Package: tsduck-tools
+Architecture: aarch64
+Installed-Size: 2928
+Maintainer: @termux
+Version: 3.46.5001-1
+Homepage: https://tsduck.io/
+Depends: libtsduck (= 3.46.5001-1)
+Description: Command line tools for TSDuck
+Filename: ./tsduck-tools_3.46.5001-1_aarch64.deb
+Size: 381696
+MD5sum: e7114cceeda1d577be5236b97db61340
+SHA1: ac2b40bf627c1ccc954f4ea15e84f2352eab4c2f
+SHA256: 71f7c4601c9b850676da10e8b80849cc83f986e66a90e68486fde3d66206a1ff
 
 Package: uv
 Architecture: aarch64
