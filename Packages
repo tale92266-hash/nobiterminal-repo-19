@@ -660,3 +660,18 @@ Size: 13496
 MD5sum: 069f4b4b8ba291eee388a761d9ec4020
 SHA1: d6736f3ebbd4704f4214725344a9655569ecc3f0
 SHA256: 55bdc7bda3ed6b93bdc4dc30bf8de1e9d0ce5286595b86dae7d42fb2ce15f239
+
+Package: zsh
+Architecture: aarch64
+Installed-Size: 9188
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 5.9.3-1
+Homepage: https://www.zsh.org
+Depends: libandroid-support, libcap, ncurses, termux-tools, pcre2
+Recommends: command-not-found, zsh-completions
+Description: Shell with lots of features
+Filename: ./zsh_5.9.3-1_aarch64.deb
+Size: 2024920
+MD5sum: 58bc87bce58e307b709519315e45d6c7
+SHA1: cf58905fb1dcccc34f0fc6d0858722bbbc8bd2b3
+SHA256: 016ee42922d61d8b59ff1c9f129c92d29d262afd5a471dd40e32585a514f42f7
