@@ -26,6 +26,23 @@ MD5sum: abf5c0b0f32baf783acb3eecf49a1ec0
 SHA1: fbf1d25987343b7cfb5bec914e33315663ee78fb
 SHA256: 3725243ec32f2b31c217c622c17e3d80a6a3d3a7c593489bdfdfa1b6998d4ff3
 
+Package: cronie
+Architecture: aarch64
+Installed-Size: 292
+Maintainer: @termux
+Version: 1.8.0-1
+Homepage: https://github.com/cronie-crond/cronie/
+Depends: dash
+Conflicts: busybox (<< 1.31.1-11)
+Replaces: anacron
+Suggests: termux-services
+Description: Daemon that runs specified programs at scheduled times and related tools
+Filename: ./cronie_1.8.0-1_aarch64.deb
+Size: 59328
+MD5sum: f0ec7b106c5fee86484af97dfb616bdf
+SHA1: 8c544d0d1c417b8b4c31fea9d6219bc77f88c9bc
+SHA256: 2714268f9ccd437bcf6cbb15a04ed656abe76b2ed2789919ea801a45d20b811c
+
 Package: delve
 Architecture: aarch64
 Installed-Size: 14244
@@ -193,6 +210,20 @@ MD5sum: 826f5e661d79966a401135cfb1023f32
 SHA1: 9a64dddd3701864a5f573b57f1aa366f0d34a1b3
 SHA256: e71b82fd30d4fdfff9ac88c3f32d166379495ae6ce809bedf33b9e6f3589d466
 
+Package: librime
+Architecture: aarch64
+Installed-Size: 3180
+Maintainer: @termux
+Version: 1.19.0-1
+Homepage: https://rime.im/
+Depends: boost, leveldb, libc++, libopencc, libyaml-cpp, marisa
+Description: A modular, extensible input method engine in cross-platform C++ code
+Filename: ./librime_1.19.0-1_aarch64.deb
+Size: 723580
+MD5sum: a52785ffc66a26a081ea73b4adf35e3e
+SHA1: a2bf8e3c2eb6c1d0778797baceb2da5e64da5df2
+SHA256: cfdeaf4cb2ed581845b676d3b172de277ea5a42546636187e3eb085d66a29bae
+
 Package: libsimdutf
 Architecture: aarch64
 Installed-Size: 1264
@@ -205,6 +236,63 @@ Size: 158284
 MD5sum: 21492aff2d22af6d3822cd06a2b4c9aa
 SHA1: cb576b91936c6be686f9ca9cec216048269b6aaa
 SHA256: 7139b3428821431d689133e79c653530e07109b5bab251365336900949d952b4
+
+Package: libtalloc-static
+Architecture: aarch64
+Installed-Size: 108
+Maintainer: @termux
+Version: 2.6.0-1
+Homepage: https://talloc.samba.org/talloc/doc/html/index.html
+Depends: libtalloc (= 2.6.0-1)
+Description: Static libraries for libtalloc
+Filename: ./libtalloc-static_2.6.0-1_aarch64.deb
+Size: 11632
+MD5sum: b1f3aa32d1861baf235fbb530399bec1
+SHA1: c720f36cdae42eb22fd448bd4de6a45e183a1514
+SHA256: 3ac1d357dfbb79bdc7463707f6d71a47f4c4326e4473442b6b3494caa8eee569
+
+Package: libtalloc
+Architecture: aarch64
+Installed-Size: 176
+Maintainer: @termux
+Version: 2.6.0-1
+Homepage: https://talloc.samba.org/talloc/doc/html/index.html
+Breaks: libtalloc-dev
+Replaces: libtalloc-dev
+Description: Hierarchical, reference counted memory pool system with destructors
+Filename: ./libtalloc_2.6.0-1_aarch64.deb
+Size: 34452
+MD5sum: bffc7dea16a96c0e9f63245fed3a8c0c
+SHA1: 095bc7e1a0c5596ed3ab13becd98b2e15624ecde
+SHA256: e7af0330187b13db8f77690a4f21e509b18c1b0fb73159b29849056fc205a703
+
+Package: libtatsu-static
+Architecture: aarch64
+Installed-Size: 112
+Maintainer: @termux
+Version: 1.2.0-1
+Homepage: https://libimobiledevice.org/
+Depends: libtatsu (= 1.2.0-1)
+Description: Static libraries for libtatsu
+Filename: ./libtatsu-static_1.2.0-1_aarch64.deb
+Size: 17640
+MD5sum: 27fc327567fa332f91a6b2150f2b8935
+SHA1: 30b5805b91059330cbcf70e69c80286317fb18d2
+SHA256: 17d03ff3a34cd50051a40eb77120440156b8d5bc9bcdb0b1c8d4b1fa74a72b08
+
+Package: libtatsu
+Architecture: aarch64
+Installed-Size: 112
+Maintainer: @termux
+Version: 1.2.0-1
+Homepage: https://libimobiledevice.org/
+Depends: libcurl (>= 7.0), libplist
+Description: Library handling the communication with Apple's Tatsu Signing Server (TSS)
+Filename: ./libtatsu_1.2.0-1_aarch64.deb
+Size: 17488
+MD5sum: 0c8a7cde95371780bfb67ad6767f5357
+SHA1: f34f4947faf970b5bcdb3908df05fa43779c85ff
+SHA256: 82437cf1f509bceb623e91fb553dfc54a181d91f8c7e5f61eff41505261f6106
 
 Package: libtsduck-static
 Architecture: aarch64
@@ -558,6 +646,20 @@ Size: 3009936
 MD5sum: ff650922fed929582d35c06fe0c36e4b
 SHA1: 87fa82d4a5abc9e4c41d47b7ab84dfe5e1dd14de
 SHA256: 5570b5973e2d1f2cdf099062bf6424f200907f8393b48c57566147c0363815db
+
+Package: trurl
+Architecture: aarch64
+Installed-Size: 100
+Maintainer: @termux
+Version: 0.16.2-1
+Homepage: https://curl.se/trurl/
+Depends: libcurl
+Description: trurl is a command line tool that parses and manipulates URLs
+Filename: ./trurl_0.16.2-1_aarch64.deb
+Size: 24980
+MD5sum: 22ad1df8e8df0e976119d10b552b23b3
+SHA1: 507f0b511d7009a51f4e16b14a950f645448ef27
+SHA256: 21290a6666312015073ae1dcb068d32c7a7c0c72e85cfbbf13579be0d1fc883a
 
 Package: tsduck-java
 Architecture: aarch64
