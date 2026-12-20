@@ -676,6 +676,20 @@ MD5sum: 6d5bea7dbd9ada91e73382c6b54d09f3
 SHA1: ef66103b606112f8a47a4a75df24f37a82376667
 SHA256: 5f9d5eb4b38db434b4e95788d647d5b8018c5e20ca955ec46e7c05c1e77906ff
 
+Package: sccache
+Architecture: aarch64
+Installed-Size: 17572
+Maintainer: @termux
+Version: 0.22.0-1
+Homepage: https://github.com/mozilla/sccache
+Depends: openssl
+Description: sccache is ccache with cloud storage
+Filename: ./sccache_0.22.0-1_aarch64.deb
+Size: 5703596
+MD5sum: b901b62de26500b92165a925a023abf1
+SHA1: 01487ddbc694ef7ba2b656507a44a05ee3fc09a5
+SHA256: bdd994202ff2dd0b6a49af4dbc3a8bb3876286cab3014154251e1c6190f51adc
+
 Package: sing-box
 Architecture: aarch64
 Installed-Size: 46772
