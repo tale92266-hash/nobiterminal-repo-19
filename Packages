@@ -181,6 +181,19 @@ MD5sum: 0e1806f3046e87c83375f81236839eb5
 SHA1: 6c330a84b3e081b5aacf156d7f6a251c3c817cb6
 SHA256: 56db47712a9f247b2e605d9232708f01976beec07320e5c8ec11b0b6c66a6b1a
 
+Package: just
+Architecture: aarch64
+Installed-Size: 5228
+Maintainer: @flipee
+Version: 1.60.0-1
+Homepage: https://just.systems
+Description: A handy way to save and run project-specific commands
+Filename: ./just_1.60.0-1_aarch64.deb
+Size: 1525120
+MD5sum: f70b7eda04cfce4b49009aebf1cf0296
+SHA1: 99ea2bee8f60adf29944dfe76a28dceb41fa02fa
+SHA256: def0e89153073a54119f1ea16b87300a23f3c8fdef72f9b8c1f82babc31e99f7
+
 Package: libblosc2
 Architecture: aarch64
 Installed-Size: 1180
