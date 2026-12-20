@@ -619,6 +619,20 @@ MD5sum: ac6a92764b1caa1da9ba01652ba836cc
 SHA1: b989c689c065e6e36c81c573675cb2fa9dba41cd
 SHA256: c1f32e935fb0cb6153669ed0cd24fdbd6fda8f4226f088ebce81bfb764e341c8
 
+Package: samba
+Architecture: aarch64
+Installed-Size: 29212
+Maintainer: @termux
+Version: 4.25.4-1
+Homepage: https://www.samba.org/
+Depends: krb5, libandroid-execinfo, libandroid-spawn, libbsd, libcap, libcrypt, libgnutls, libiconv, libicu, libpopt, libtalloc, libtasn1, libtirpc, ncurses, openssl, readline, tdb-tools, zlib
+Description: SMB/CIFS fileserver
+Filename: ./samba_4.25.4-1_aarch64.deb
+Size: 6952580
+MD5sum: 6d5bea7dbd9ada91e73382c6b54d09f3
+SHA1: ef66103b606112f8a47a4a75df24f37a82376667
+SHA256: 5f9d5eb4b38db434b4e95788d647d5b8018c5e20ca955ec46e7c05c1e77906ff
+
 Package: sing-box
 Architecture: aarch64
 Installed-Size: 46772
