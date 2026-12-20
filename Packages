@@ -704,6 +704,22 @@ MD5sum: ff650922fed929582d35c06fe0c36e4b
 SHA1: 87fa82d4a5abc9e4c41d47b7ab84dfe5e1dd14de
 SHA256: 5570b5973e2d1f2cdf099062bf6424f200907f8393b48c57566147c0363815db
 
+Package: tesseract
+Architecture: aarch64
+Installed-Size: 28688
+Maintainer: @termux
+Version: 5.5.6-1
+Homepage: https://github.com/tesseract-ocr/tesseract
+Breaks: tesseract-dev
+Depends: fontconfig, glib, harfbuzz, leptonica, libandroid-glob, libandroid-posix-semaphore, libarchive, libc++, libcairo, libcurl, libicu, pango
+Replaces: tesseract-dev
+Description: Tesseract is probably the most accurate open source OCR engine available
+Filename: ./tesseract_5.5.6-1_aarch64.deb
+Size: 9787468
+MD5sum: 8b36b561d80d77cbc4e6deb867d5c41e
+SHA1: c4bddc2c9f3bc8aff64564a15aabf344b18a7487
+SHA256: a060ae17fd7694cfe051f8b8c3809f37e4dd1916b7d862316005ebf328ee0d7e
+
 Package: trurl
 Architecture: aarch64
 Installed-Size: 100
