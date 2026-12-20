@@ -12,6 +12,20 @@ MD5sum: 907c6c480fcc695a914f88992d08cdde
 SHA1: 466a7c2c15f9365af1ea85c23ef9c3094674edbb
 SHA256: b9a22439352c87bf30097d84081984702d02f017f6752046c87d27e649011b8b
 
+Package: cookcli
+Architecture: aarch64
+Installed-Size: 26352
+Maintainer: @termux
+Version: 0.43.1-1
+Homepage: https://cooklang.org
+Depends: openssl
+Description: A suite of tools to create shopping lists and maintain food recipes
+Filename: ./cookcli_0.43.1-1_aarch64.deb
+Size: 9143652
+MD5sum: abf5c0b0f32baf783acb3eecf49a1ec0
+SHA1: fbf1d25987343b7cfb5bec914e33315663ee78fb
+SHA256: 3725243ec32f2b31c217c622c17e3d80a6a3d3a7c593489bdfdfa1b6998d4ff3
+
 Package: fastfetch
 Architecture: aarch64
 Installed-Size: 3720
