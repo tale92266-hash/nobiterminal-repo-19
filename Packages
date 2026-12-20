@@ -151,6 +151,20 @@ MD5sum: 0e1806f3046e87c83375f81236839eb5
 SHA1: 6c330a84b3e081b5aacf156d7f6a251c3c817cb6
 SHA256: 56db47712a9f247b2e605d9232708f01976beec07320e5c8ec11b0b6c66a6b1a
 
+Package: libblosc2
+Architecture: aarch64
+Installed-Size: 1180
+Maintainer: @termux
+Version: 3.10.0-1
+Homepage: https://www.blosc.org
+Depends: liblz4, zlib, zstd
+Description: A blocking, shuffling and loss-less compression library
+Filename: ./libblosc2_3.10.0-1_aarch64.deb
+Size: 340036
+MD5sum: 0822df44e3dcb4683016e3a3a8f7d094
+SHA1: b361ed055f08255af6519efedce9ec1993f68f80
+SHA256: 5f233c6b5698696fe1a7c7c3911cf0a7e25a5d88f928747d816b9cd93674c168
+
 Package: libmariadbcpp-static
 Architecture: aarch64
 Installed-Size: 4156
