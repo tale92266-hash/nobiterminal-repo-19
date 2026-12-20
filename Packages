@@ -425,6 +425,21 @@ MD5sum: e51648b0e3af46330bf6f9e54082d2cb
 SHA1: 613cb77dafa92017e097fc854365f58d4b4c1064
 SHA256: 106977fdd0f21969431179e8622798a31a3d62df68ca5b842a0a0e0c714cb427
 
+Package: nushell
+Architecture: aarch64
+Installed-Size: 69036
+Maintainer: @termux
+Version: 0.118.0-1
+Homepage: https://www.nushell.sh
+Depends: openssl
+Recommends: command-not-found, termux-api
+Description: A new type of shell operating on structured data
+Filename: ./nushell_0.118.0-1_aarch64.deb
+Size: 16423348
+MD5sum: 297ed0ff91b6834eec1682870b019423
+SHA1: f85fe809895458978fb4c6dd00d9c2e927adb0ca
+SHA256: dc7188672099dd1963ea7817139ee29186b252f4cf5e0907afe611e09a16f58d
+
 Package: ollama-backend-vulkan
 Architecture: aarch64
 Installed-Size: 9892
