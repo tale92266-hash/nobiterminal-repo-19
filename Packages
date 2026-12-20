@@ -26,6 +26,21 @@ MD5sum: 907c6c480fcc695a914f88992d08cdde
 SHA1: 466a7c2c15f9365af1ea85c23ef9c3094674edbb
 SHA256: b9a22439352c87bf30097d84081984702d02f017f6752046c87d27e649011b8b
 
+Package: bazel
+Architecture: aarch64
+Installed-Size: 85656
+Maintainer: @termux
+Version: 9.4.0-1
+Homepage: https://bazel.build/
+Breaks: openjdk-17
+Depends: ca-certificates, libarchive, openjdk-21, patch, unzip, zip
+Description: Correct, reproducible, and fast builds for everyone
+Filename: ./bazel_9.4.0-1_aarch64.deb
+Size: 37032888
+MD5sum: bb36ef7308b5cc9508d27d692b3a3114
+SHA1: 0a75251868e36e6cce9f6ee14f8e890da107d54e
+SHA256: d34e7ad6d5b5a233feea1b724a0961626bca03f05020ddd3bf7d8a14357ee1b0
+
 Package: cookcli
 Architecture: aarch64
 Installed-Size: 26352
