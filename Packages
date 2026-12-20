@@ -194,6 +194,20 @@ MD5sum: 31944e65ba4cabeed5c76211836b0cd6
 SHA1: 097552c68ce615cbeb26f05985be5f7e8fdb17e1
 SHA256: 63dc66fc9c651582b5aa83af06718649516863f101afce7d7abf1f9eb82ae5bf
 
+Package: libzim
+Architecture: aarch64
+Installed-Size: 1076
+Maintainer: @termux
+Version: 9.9.1-1
+Homepage: https://openzim.org
+Depends: libc++, libicu, liblzma, libxapian, zstd
+Description: The ZIM library is the reference implementation for the ZIM file format.
+Filename: ./libzim_9.9.1-1_aarch64.deb
+Size: 251680
+MD5sum: 7df9456ed1b0bcb3003aecd0d17ab86b
+SHA1: 3bd6799771c737ec8216d162d82cfbf5fdf51cc3
+SHA256: e6e6b078053fe5cf23a25cf2f027f8afed1b2e7a256d5eb298c6eb489c6c5c7b
+
 Package: marksman
 Architecture: aarch64
 Installed-Size: 19696
