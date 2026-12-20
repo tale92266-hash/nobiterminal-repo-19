@@ -438,6 +438,20 @@ MD5sum: df7fb16b46dca4d709cec6361d569ce1
 SHA1: 6c665ea0043165ad181247c46ae9dfba1482f05a
 SHA256: 2d9bccce2e240cc5dbf0838917900f96a054d71084f8f27fb23ddf76431d7771
 
+Package: starship
+Architecture: aarch64
+Installed-Size: 10488
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 1.28.1-1
+Homepage: https://starship.rs
+Suggests: nerdfix, taplo
+Description: A minimal, blazing fast, and extremely customizable prompt for any shell
+Filename: ./starship_1.28.1-1_aarch64.deb
+Size: 3009936
+MD5sum: ff650922fed929582d35c06fe0c36e4b
+SHA1: 87fa82d4a5abc9e4c41d47b7ab84dfe5e1dd14de
+SHA256: 5570b5973e2d1f2cdf099062bf6424f200907f8393b48c57566147c0363815db
+
 Package: tsduck-java
 Architecture: aarch64
 Installed-Size: 48
