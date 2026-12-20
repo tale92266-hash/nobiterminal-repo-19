@@ -277,6 +277,64 @@ MD5sum: 826f5e661d79966a401135cfb1023f32
 SHA1: 9a64dddd3701864a5f573b57f1aa366f0d34a1b3
 SHA256: e71b82fd30d4fdfff9ac88c3f32d166379495ae6ce809bedf33b9e6f3589d466
 
+Package: libnghttp3-static
+Architecture: aarch64
+Installed-Size: 348
+Maintainer: @termux
+Version: 1.20.0-1
+Homepage: https://nghttp2.org/nghttp3/
+Depends: libnghttp3 (= 1.20.0-1)
+Description: Static libraries for libnghttp3
+Filename: ./libnghttp3-static_1.20.0-1_aarch64.deb
+Size: 67280
+MD5sum: 98fdb8881e7a1712f746a09132e3cb88
+SHA1: 7f7b570b6a19a0a1a8e95af7e988215a31db5d3c
+SHA256: ec8a97b569cb725919814b3ed5fb944e6fef6ad9008b042c701e534d2b857d78
+
+Package: libnghttp3
+Architecture: aarch64
+Installed-Size: 356
+Maintainer: @termux
+Version: 1.20.0-1
+Homepage: https://nghttp2.org/nghttp3/
+Essential: yes
+Description: HTTP/3 library written in C
+Filename: ./libnghttp3_1.20.0-1_aarch64.deb
+Size: 73052
+MD5sum: 7585071de8889b981028d3236fc44e83
+SHA1: 790743dc92a05dd992e34347796cf85f9830c3ca
+SHA256: 2cd3e9a31d6befd1f03395378785e505d9ba1e7773f1128b517d247fbd3b2093
+
+Package: libngtcp2-static
+Architecture: aarch64
+Installed-Size: 868
+Maintainer: @termux
+Version: 1.27.0-1
+Homepage: https://github.com/ngtcp2/ngtcp2
+Depends: libngtcp2 (= 1.27.0-1)
+Description: Static libraries for libngtcp2
+Filename: ./libngtcp2-static_1.27.0-1_aarch64.deb
+Size: 160752
+MD5sum: b249b152082fdb91aedd6cd53e326def
+SHA1: a40bf436880e63c2f23c723cdaaf58228300d5b9
+SHA256: 4220f6f4af9df73639b5216faff4005ddc142e4acdabf173bb5f6139fe21f52f
+
+Package: libngtcp2
+Architecture: aarch64
+Installed-Size: 816
+Maintainer: @termux
+Version: 1.27.0-1
+Homepage: https://github.com/ngtcp2/ngtcp2
+Breaks: libcurl (<< 8.24.0-1), libunbound (<< 1.26.3-1)
+Pre-Depends: openssl (>= 1:4.1.1)
+Depends: openssl (>= 1:4.1.1)
+Description: Implementation of IETF QUIC protocol
+Filename: ./libngtcp2_1.27.0-1_aarch64.deb
+Size: 179468
+MD5sum: 81be4eccdaf20b8a0e9d2059eaba825e
+SHA1: 63c4247a956055696c7c4515aae4d4321cfc8da7
+SHA256: d8a443387e98bf4890e6dceb6f035e73d3d1db23a3b990ed3c636fb6a82a929b
+
 Package: librime
 Architecture: aarch64
 Installed-Size: 3180
