@@ -57,6 +57,19 @@ MD5sum: b4dd6ba0e833741e8d4c3419b90f6772
 SHA1: 01ca0e39b9e03631fc296ec39454f1f700fb0581
 SHA256: 635bc2522b58521b7a00b9036cbafb43ac8450f375a3745cb4c822b770ce2d20
 
+Package: dnscontrol
+Architecture: aarch64
+Installed-Size: 165208
+Maintainer: Izumi Sena Sora <info@unordinary.eu.org>
+Version: 5.13.0-1
+Homepage: https://dnscontrol.org/
+Description: Infrastructure as code for DNS!
+Filename: ./dnscontrol_5.13.0-1_aarch64.deb
+Size: 22604764
+MD5sum: c95d4a4012916994e3b5eade8728b6e1
+SHA1: 7e81e44c20aa963d30df4353c6bf08e11b4b6a48
+SHA256: c876b07b83e9dc6c401e5ca3be230d68a01bac8cc7699067177c6f7f15478cbf
+
 Package: fastfetch
 Architecture: aarch64
 Installed-Size: 3720
