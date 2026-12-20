@@ -365,6 +365,21 @@ MD5sum: 245c7e6e9d05b1039c9b81879be565b3
 SHA1: 43eea578e74b990f677bef243cb4eee23899a7cd
 SHA256: aeee26bf08ff8f9b22effbdb28c39e4d5511b14bf8bdb18fad2cb55ba33cf8d1
 
+Package: moor
+Architecture: aarch64
+Installed-Size: 24064
+Maintainer: @termux
+Version: 2.20.0-1
+Homepage: https://github.com/walles/moor
+Conflicts: moar
+Replaces: moar
+Description: A pager designed to just do the right thing without any configuration
+Filename: ./moor_2.20.0-1_aarch64.deb
+Size: 4679776
+MD5sum: b80b4f2b5c582023619b0ec29f787c73
+SHA1: e25bdb3d36811764eb9cce176480099827de9407
+SHA256: 9103572910c886c70ac1e4aaa43cd95ca06b6df9b3b9e66bc394737545cc64da
+
 Package: mycli
 Architecture: aarch64
 Installed-Size: 2868
