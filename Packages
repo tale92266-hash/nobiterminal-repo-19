@@ -123,6 +123,34 @@ MD5sum: 0e1806f3046e87c83375f81236839eb5
 SHA1: 6c330a84b3e081b5aacf156d7f6a251c3c817cb6
 SHA256: 56db47712a9f247b2e605d9232708f01976beec07320e5c8ec11b0b6c66a6b1a
 
+Package: libmariadbcpp-static
+Architecture: aarch64
+Installed-Size: 4156
+Maintainer: @termux
+Version: 1.1.10-1
+Homepage: https://mariadb.com/docs/clients/mariadb-connectors/connector-cpp/
+Depends: libmariadbcpp (= 1.1.10-1)
+Description: Static libraries for libmariadbcpp
+Filename: ./libmariadbcpp-static_1.1.10-1_aarch64.deb
+Size: 491356
+MD5sum: 8d5187be5e522eceaf5e67e43df39f4f
+SHA1: ca0c68aa74b54b71cb4cebc679fe6737fb842ea7
+SHA256: b299371efdca623d31adc099c9d83780063ccf2a402d63b188d9245309e55928
+
+Package: libmariadbcpp
+Architecture: aarch64
+Installed-Size: 2388
+Maintainer: @termux
+Version: 1.1.10-1
+Homepage: https://mariadb.com/docs/clients/mariadb-connectors/connector-cpp/
+Depends: libc++, openssl, zlib
+Description: Enables C++ applications to establish client connections to MariaDB Enterprise over TLS
+Filename: ./libmariadbcpp_1.1.10-1_aarch64.deb
+Size: 553952
+MD5sum: 826f5e661d79966a401135cfb1023f32
+SHA1: 9a64dddd3701864a5f573b57f1aa366f0d34a1b3
+SHA256: e71b82fd30d4fdfff9ac88c3f32d166379495ae6ce809bedf33b9e6f3589d466
+
 Package: libtsduck-static
 Architecture: aarch64
 Installed-Size: 54140
