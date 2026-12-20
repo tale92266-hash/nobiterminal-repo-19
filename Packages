@@ -1,3 +1,17 @@
+Package: arturo
+Architecture: aarch64
+Installed-Size: 9048
+Maintainer: Komo @mbekkomo
+Version: 0.11.1-1
+Homepage: https://arturo-lang.io
+Depends: libgmp, libmpfr, libsqlite, pcre
+Description: Simple, expressive & portable programming language for efficient scripting
+Filename: ./arturo_0.11.1-1_aarch64.deb
+Size: 2383580
+MD5sum: 618752fe2b9cca2e7da1aa968d7bbb41
+SHA1: 06fc9709633e72299e1f18ed3c38b2ee4c2cc1d1
+SHA256: 612ef1d66cd71e5c6d1902aad6b491c541c11b9847d9afd222800f838284761f
+
 Package: atuin
 Architecture: aarch64
 Installed-Size: 65592
