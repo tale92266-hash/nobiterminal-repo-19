@@ -456,6 +456,19 @@ MD5sum: b9842a342432f8eb89d52519265a1de8
 SHA1: bb06fc9776194b00071b8af203f0fb9fa5227a36
 SHA256: 593d65c4bf7046bce6d11e88506dc9b7bf4e0c6c30028b18ac191c4b50f20ce0
 
+Package: onefetch
+Architecture: aarch64
+Installed-Size: 10336
+Maintainer: @termux
+Version: 3.5.0-1
+Homepage: https://onefetch.dev/
+Description: A command-line Git information tool written in Rust
+Filename: ./onefetch_3.5.0-1_aarch64.deb
+Size: 4329144
+MD5sum: 3df22e4880e4c32699ac247582aa4053
+SHA1: 3fefa6121149a57abadcc4434004b72cf2f7421a
+SHA256: 41334d09324c0fe40c973fd6931e1683375c5a146b5ee2a44878b668c90ec77c
+
 Package: php-apache-ldap
 Architecture: aarch64
 Installed-Size: 168
