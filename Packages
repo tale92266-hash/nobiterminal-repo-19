@@ -194,6 +194,19 @@ MD5sum: f70b7eda04cfce4b49009aebf1cf0296
 SHA1: 99ea2bee8f60adf29944dfe76a28dceb41fa02fa
 SHA256: def0e89153073a54119f1ea16b87300a23f3c8fdef72f9b8c1f82babc31e99f7
 
+Package: libasio
+Architecture: all
+Installed-Size: 7464
+Maintainer: @termux
+Version: 1.40.0-1
+Homepage: https://think-async.com/Asio
+Description: Cross-platform C++ library for network and low-level I/O programming
+Filename: ./libasio_1.40.0-1_all.deb
+Size: 473580
+MD5sum: b8e9828a4854548ee2c9bc0382a66e56
+SHA1: 30cd5649ac1f436c567f6bad0bee9e42b446f652
+SHA256: b59736b067a8efad8c3445fc8be6c3759964104f89ba5f128c2666839a05c25c
+
 Package: libblosc2
 Architecture: aarch64
 Installed-Size: 1180
@@ -377,6 +390,23 @@ Size: 251680
 MD5sum: 7df9456ed1b0bcb3003aecd0d17ab86b
 SHA1: 3bd6799771c737ec8216d162d82cfbf5fdf51cc3
 SHA256: e6e6b078053fe5cf23a25cf2f027f8afed1b2e7a256d5eb298c6eb489c6c5c7b
+
+Package: manpages
+Architecture: all
+Installed-Size: 18796
+Maintainer: @termux
+Version: 6.21-1
+Homepage: https://www.kernel.org/doc/man-pages/
+Depends: mandoc
+Conflicts: linux-man-pages
+Replaces: linux-man-pages
+Provides: linux-man-pages
+Description: Man pages for linux kernel and C library interfaces
+Filename: ./manpages_6.21-1_all.deb
+Size: 5749268
+MD5sum: 88ea141a553d852aaee21148bb079488
+SHA1: 8a9bd9c90346c6799117e3c077b1642b00611b8c
+SHA256: bb15b225795fdcbf21c6165f4773428d64b42e46dc01a7c264e035bf38e8a998
 
 Package: marksman
 Architecture: aarch64
