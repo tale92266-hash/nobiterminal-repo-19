@@ -26,6 +26,20 @@ MD5sum: abf5c0b0f32baf783acb3eecf49a1ec0
 SHA1: fbf1d25987343b7cfb5bec914e33315663ee78fb
 SHA256: 3725243ec32f2b31c217c622c17e3d80a6a3d3a7c593489bdfdfa1b6998d4ff3
 
+Package: delve
+Architecture: aarch64
+Installed-Size: 14244
+Maintainer: Krishna kanhaiya @kcubeterm
+Version: 1.28.0-1
+Homepage: https://github.com/go-delve/delve
+Depends: golang, git
+Description: A debugger for the Go programming language
+Filename: ./delve_1.28.0-1_aarch64.deb
+Size: 3699944
+MD5sum: b4dd6ba0e833741e8d4c3419b90f6772
+SHA1: 01ca0e39b9e03631fc296ec39454f1f700fb0581
+SHA256: 635bc2522b58521b7a00b9036cbafb43ac8450f375a3745cb4c822b770ce2d20
+
 Package: fastfetch
 Architecture: aarch64
 Installed-Size: 3720
