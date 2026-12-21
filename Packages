@@ -1,3 +1,17 @@
+Package: appstream
+Architecture: aarch64
+Installed-Size: 2516
+Maintainer: @termux
+Version: 1.2.4-1
+Homepage: https://www.freedesktop.org/wiki/Distributions/AppStream/
+Depends: curl, glib, libfyaml, libxml2, libxmlb, zstd
+Description: Provides a standard for creating app stores across distributions
+Filename: ./appstream_1.2.4-1_aarch64.deb
+Size: 369732
+MD5sum: 6acf6529df664d538c1a1019e10d67c7
+SHA1: e6254a653426dd84476b4597a8c09f0dfe3b3f73
+SHA256: 1dacacfbd0ce31a69bd6a36e4226ebb6ed232485dd5c778597419a7ca7df7901
+
 Package: arturo
 Architecture: aarch64
 Installed-Size: 9048
@@ -40,6 +54,20 @@ Size: 37032888
 MD5sum: bb36ef7308b5cc9508d27d692b3a3114
 SHA1: 0a75251868e36e6cce9f6ee14f8e890da107d54e
 SHA256: d34e7ad6d5b5a233feea1b724a0961626bca03f05020ddd3bf7d8a14357ee1b0
+
+Package: cargo-binstall
+Architecture: aarch64
+Installed-Size: 10892
+Maintainer: @termux
+Version: 1.31.0-1
+Homepage: https://github.com/cargo-bins/cargo-binstall
+Depends: resolv-conf
+Description: Tool to fetch and install precompiled musl-based static binaries from the Rust ecosystem
+Filename: ./cargo-binstall_1.31.0-1_aarch64.deb
+Size: 4062552
+MD5sum: a1c70f909062eaf3aeeacd448bd87c7e
+SHA1: 80d4b00cc4e924a6b6b57639f04467a032315f8d
+SHA256: f09c897894454db91ca96128ef4e548e85f6302b38e0d269701ba77d19c6c9ef
 
 Package: cookcli
 Architecture: aarch64
@@ -225,6 +253,20 @@ MD5sum: 525ec53d8511a77944c2864380127d20
 SHA1: ff85568f30914e0ae7c5826e61321d304351d927
 SHA256: ba984e4787a1afe235d03e3cee1cc3c44e95fb5d82d9669b3694efd5232c1a4a
 
+Package: html2text
+Architecture: aarch64
+Installed-Size: 284
+Maintainer: @termux
+Version: 1:2.5.0-1
+Homepage: http://www.mbayer.de/html2text/
+Depends: libc++, libiconv
+Description: Utility that converts HTML documents into plain text
+Filename: ./html2text_1:2.5.0-1_aarch64.deb
+Size: 77884
+MD5sum: 13d1fa01e6f45c5f000d07c79adc861c
+SHA1: e81f2a101cd493faa0e652efe2cb573f993388bd
+SHA256: 020f0a19de9e1f5f481a2cd058acc7c530ee264f3bd71d94d9c651b3bd78ed59
+
 Package: hugo
 Architecture: aarch64
 Installed-Size: 67228
@@ -393,6 +435,34 @@ MD5sum: 81be4eccdaf20b8a0e9d2059eaba825e
 SHA1: 63c4247a956055696c7c4515aae4d4321cfc8da7
 SHA256: d8a443387e98bf4890e6dceb6f035e73d3d1db23a3b990ed3c636fb6a82a929b
 
+Package: libopenmpt-static
+Architecture: aarch64
+Installed-Size: 16660
+Maintainer: @termux
+Version: 0.8.11-1
+Homepage: https://lib.openmpt.org/libopenmpt/
+Depends: libopenmpt (= 0.8.11-1)
+Description: Static libraries for libopenmpt
+Filename: ./libopenmpt-static_0.8.11-1_aarch64.deb
+Size: 1395208
+MD5sum: c545eaa210b79d798c371e3490ab84d2
+SHA1: b4d881249e537649f2c218d36c9ff189351fb952
+SHA256: b0fc1f78344901706623ed3c8ae4d048bb09d40e1a9c16f968918d90ba418efa
+
+Package: libopenmpt
+Architecture: aarch64
+Installed-Size: 1984
+Maintainer: @termux
+Version: 0.8.11-1
+Homepage: https://lib.openmpt.org/libopenmpt/
+Depends: libc++, libvorbis, libmpg123, zlib
+Description: Library to render tracker music formats to a PCM audio stream
+Filename: ./libopenmpt_0.8.11-1_aarch64.deb
+Size: 544256
+MD5sum: 46471999a5b6f637f52bb6945e907423
+SHA1: 8070c8621b50f365733173db79debb63c0ab8cfc
+SHA256: b0ec92d0bed2a55dc63af765cd75342609536f47a92b49f80157084388c417ec
+
 Package: librime
 Architecture: aarch64
 Installed-Size: 3180
@@ -506,6 +576,19 @@ Size: 4822040
 MD5sum: 31944e65ba4cabeed5c76211836b0cd6
 SHA1: 097552c68ce615cbeb26f05985be5f7e8fdb17e1
 SHA256: 63dc66fc9c651582b5aa83af06718649516863f101afce7d7abf1f9eb82ae5bf
+
+Package: libwolfssl
+Architecture: aarch64
+Installed-Size: 6404
+Maintainer: @termux
+Version: 5.9.6-1
+Homepage: https://www.wolfssl.com/
+Description: A small, fast, portable implementation of TLS/SSL for embedded devices to the cloud
+Filename: ./libwolfssl_5.9.6-1_aarch64.deb
+Size: 1082996
+MD5sum: fee1352967043ee9ce8269605d02ddb3
+SHA1: 4a8baa2b801da8ba6486dbcb3ee97c71c0d97b4f
+SHA256: e65820ea41678660e19d1a82240e2cff2fb9a366912ebb2cad018d02e425f2ed
 
 Package: libzim
 Architecture: aarch64
@@ -716,6 +799,22 @@ MD5sum: 3df22e4880e4c32699ac247582aa4053
 SHA1: 3fefa6121149a57abadcc4434004b72cf2f7421a
 SHA256: 41334d09324c0fe40c973fd6931e1683375c5a146b5ee2a44878b668c90ec77c
 
+Package: openmpt123
+Architecture: aarch64
+Installed-Size: 372
+Maintainer: @termux
+Version: 0.8.11-1
+Homepage: https://lib.openmpt.org/libopenmpt/
+Depends: libflac, libsndfile, pulseaudio, libopenmpt (= 0.8.11-1)
+Breaks: libopenmpt (<< 0.8.2-1)
+Replaces: libopenmpt (<< 0.8.2-1)
+Description: libopenmpt based command-line player for tracker music formats
+Filename: ./openmpt123_0.8.11-1_aarch64.deb
+Size: 96576
+MD5sum: dec6f3a7e389804b44ed2a5d9f2c79be
+SHA1: 27c8ad1038c66625826bfee52f51cd22b1980351
+SHA256: aee12338242d87c6cf5eb57fed67fd52c093dd77e9a2d77f78a7b037717d2506
+
 Package: php-apache-ldap
 Architecture: aarch64
 Installed-Size: 168
@@ -922,6 +1021,22 @@ Size: 4900464
 MD5sum: 7f81560074cfad9011b49362824f46a0
 SHA1: 7029d26fa34c57025bb8acbafb612cbab2db0dd5
 SHA256: 35388c66eb5561ee9bdc08ba3be59788760c1b426ceb6d4bb3d363333c680937
+
+Package: qpdf
+Architecture: aarch64
+Installed-Size: 4216
+Maintainer: @termux
+Version: 12.4.4-1
+Homepage: http://qpdf.sourceforge.net
+Breaks: qpdf-dev
+Depends: libc++, libjpeg-turbo, zlib
+Replaces: qpdf-dev
+Description: Content-Preserving PDF Transformation System
+Filename: ./qpdf_12.4.4-1_aarch64.deb
+Size: 901604
+MD5sum: b9454df9d7459dae6f35af0c0b4c9c8a
+SHA1: 1231da78377918900fad19e43651bddd7da987d4
+SHA256: 4ff69ea3cab16f186beaa4151d7453b0824529792fe04fc4194cf981b13635ee
 
 Package: railway-cli
 Architecture: aarch64
