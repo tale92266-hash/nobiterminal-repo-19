@@ -973,6 +973,20 @@ MD5sum: 41153ec43532143b99b5735abe15e8c0
 SHA1: 3ba7d4f36cea9db5c86c0dbf44fa2b1279db6e20
 SHA256: d0ac7221942dfba87354e8f89375268a17ffbc9d07cd7dd45536e538064312f2
 
+Package: prowlarr
+Architecture: aarch64
+Installed-Size: 40308
+Maintainer: @termux
+Version: 3.2.1.5871-1
+Homepage: https://prowlarr.com
+Depends: aspnetcore-runtime-10.0, dotnet-host, dotnet-runtime-10.0, libesqlite3, libcurl
+Description: An indexer manager/proxy built on the popular arr stack (server)
+Filename: ./prowlarr_3.2.1.5871-1_aarch64.deb
+Size: 11328836
+MD5sum: 02f1a765b125d6feb5f2fb13ad461560
+SHA1: 54844b7c2e18c737df78c04c77cfc921a9248d0c
+SHA256: 4ce065530dbd4648aec212a7a3ff61c289da1c206adc6fa139ca9b6dd4bc2224
+
 Package: python-ensurepip-wheels
 Architecture: all
 Installed-Size: 1948
