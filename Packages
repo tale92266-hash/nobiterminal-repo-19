@@ -293,6 +293,20 @@ MD5sum: a6ed724ae031ed928241da8154ea7b32
 SHA1: ea7ed994a87d23681024fad0c378a1b666bcd359
 SHA256: b1a111be55ca7506f427b4e6ba7ecab2cb0558d83399ad78f1416dd7baa9d5cb
 
+Package: libdart
+Architecture: aarch64
+Installed-Size: 52792
+Maintainer: Pooya Moradi <pvonmoradi@gmail.com>
+Version: 6.20.6-1
+Homepage: https://dartsim.github.io/
+Depends: libc++, eigen, assimp, libccd, libfcl, fmt, libspdlog, libbullet, libode, libpagmo, octomap, libtinyxml2
+Description: Dynamic Animation and Robotics Toolkit
+Filename: ./libdart_6.20.6-1_aarch64.deb
+Size: 12012656
+MD5sum: c2881feb30df8bafbfce5cb1d0c12fa5
+SHA1: eca8e4ccf14aedb17f9e8df811483033b03be1dd
+SHA256: 26a0bb499c64f3e513d2ca6259f8475bab570c674bddfa22faed9c97ac086128
+
 Package: libmariadbcpp-static
 Architecture: aarch64
 Installed-Size: 4156
