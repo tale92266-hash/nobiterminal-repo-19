@@ -978,6 +978,20 @@ MD5sum: b901b62de26500b92165a925a023abf1
 SHA1: 01487ddbc694ef7ba2b656507a44a05ee3fc09a5
 SHA256: bdd994202ff2dd0b6a49af4dbc3a8bb3876286cab3014154251e1c6190f51adc
 
+Package: simdjson
+Architecture: aarch64
+Installed-Size: 11236
+Maintainer: @termux
+Version: 5.5.0-1
+Homepage: https://simdjson.org/
+Depends: libc++
+Description: A C++ library to see how fast we can parse JSON with complete validation
+Filename: ./simdjson_5.5.0-1_aarch64.deb
+Size: 434068
+MD5sum: d60263a958c7eb69e735edefdc03f32c
+SHA1: df2c0ec3ad27cd315a7db851f1825dc8324df0d3
+SHA256: c25ce7c59fa32efa33405b26c7b15f8ce9e7324fb25a0a0ffed1f11c5831254a
+
 Package: sing-box
 Architecture: aarch64
 Installed-Size: 46772
@@ -1125,6 +1139,19 @@ MD5sum: 1ae2629705930353e2a37ec2fa5fd92a
 SHA1: b071de037bd9f5eb670261278e8a14d8babd2a4a
 SHA256: e87c227f354e957c565b604179622bee4dcc1faac214796fd76db4f63a4c547f
 
+Package: wego
+Architecture: aarch64
+Installed-Size: 7624
+Maintainer: @termux
+Version: 3.0-1
+Homepage: https://github.com/schachmat/wego
+Description: weather app for the terminal
+Filename: ./wego_3.0-1_aarch64.deb
+Size: 2197100
+MD5sum: 0a0083480aa70d80e6623eb94b63d194
+SHA1: e45986895f8c3be8abe81abf542dfa092a335dab
+SHA256: 716631b24d60a949ab4bcd0a66358e75c13928125dc90c868ee63c7351930926
+
 Package: xxd
 Architecture: aarch64
 Installed-Size: 68
@@ -1152,3 +1179,17 @@ Size: 2024920
 MD5sum: 58bc87bce58e307b709519315e45d6c7
 SHA1: cf58905fb1dcccc34f0fc6d0858722bbbc8bd2b3
 SHA256: 016ee42922d61d8b59ff1c9f129c92d29d262afd5a471dd40e32585a514f42f7
+
+Package: zziplib
+Architecture: aarch64
+Installed-Size: 436
+Maintainer: @termux
+Version: 0.13.81-1
+Homepage: https://zziplib.sourceforge.net/
+Depends: zlib
+Description: Provides read access to zipped files in a zip-archive, using compression based on free algorithms
+Filename: ./zziplib_0.13.81-1_aarch64.deb
+Size: 55208
+MD5sum: f66a3e6b63ce73d056399a42c1d6d9ac
+SHA1: d63ca0cea243b91538daccee9bd5361087207e71
+SHA256: f5b664cf82040b729ccd7bc7e52435a16dc564b73362c423200a76c492314739
