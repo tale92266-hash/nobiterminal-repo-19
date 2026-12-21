@@ -1052,6 +1052,20 @@ MD5sum: b9454df9d7459dae6f35af0c0b4c9c8a
 SHA1: 1231da78377918900fad19e43651bddd7da987d4
 SHA256: 4ff69ea3cab16f186beaa4151d7453b0824529792fe04fc4194cf981b13635ee
 
+Package: radarr
+Architecture: aarch64
+Installed-Size: 49052
+Maintainer: @termux
+Version: 7.1.2.11103-1
+Homepage: https://radarr.video
+Depends: aspnetcore-runtime-10.0, dotnet-host, dotnet-runtime-10.0, libesqlite3, libcurl, ffmpeg
+Description: A PVR for Usenet and BitTorrent users (server)
+Filename: ./radarr_7.1.2.11103-1_aarch64.deb
+Size: 12830052
+MD5sum: 2522325e05a147e62583a3b457457f6b
+SHA1: b5cbf11e5843f5cbace776357ed7ca8073d6dede
+SHA256: 8fcb57bf17fae967a6cfff4373f7de5cf405babdc82ac2d3a4d75677e3da8158
+
 Package: railway-cli
 Architecture: aarch64
 Installed-Size: 21152
