@@ -99,6 +99,20 @@ MD5sum: c95d4a4012916994e3b5eade8728b6e1
 SHA1: 7e81e44c20aa963d30df4353c6bf08e11b4b6a48
 SHA256: c876b07b83e9dc6c401e5ca3be230d68a01bac8cc7699067177c6f7f15478cbf
 
+Package: exiftool
+Architecture: all
+Installed-Size: 18716
+Maintainer: @termux
+Version: 13.69-1
+Homepage: https://exiftool.org/
+Depends: perl
+Description: Utility for reading, writing and editing meta information in a wide variety of files.
+Filename: ./exiftool_13.69-1_all.deb
+Size: 3977716
+MD5sum: b650f05d2bdb4ae04be8d4958689e5de
+SHA1: 07cff51dce7221726e2524735a69848a301e9d36
+SHA256: 8e1dfddce29fb0f7d74b99a9a82caea3ff9dd511f41915e326a30c778be8c939
+
 Package: fastfetch
 Architecture: aarch64
 Installed-Size: 3720
