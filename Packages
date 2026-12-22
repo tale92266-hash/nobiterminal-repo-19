@@ -349,6 +349,21 @@ MD5sum: c2881feb30df8bafbfce5cb1d0c12fa5
 SHA1: eca8e4ccf14aedb17f9e8df811483033b03be1dd
 SHA256: 26a0bb499c64f3e513d2ca6259f8475bab570c674bddfa22faed9c97ac086128
 
+Package: liblz4
+Architecture: aarch64
+Installed-Size: 372
+Maintainer: @termux
+Version: 1.11.1-1
+Homepage: https://lz4.github.io/lz4/
+Breaks: liblz4-dev
+Replaces: liblz4-dev
+Description: Fast LZ compression algorithm library
+Filename: ./liblz4_1.11.1-1_aarch64.deb
+Size: 93884
+MD5sum: 8a395d81f187ab6497d1b058c4f0b5bc
+SHA1: f7b200735e0ac2cdc314a44e885bc2b99675a7b0
+SHA256: 2ae35d4abe07da445a8637dea751947bbff48b83c931f656db9bfea08c89723d
+
 Package: libmariadbcpp-static
 Architecture: aarch64
 Installed-Size: 4156
@@ -603,6 +618,20 @@ Size: 251680
 MD5sum: 7df9456ed1b0bcb3003aecd0d17ab86b
 SHA1: 3bd6799771c737ec8216d162d82cfbf5fdf51cc3
 SHA256: e6e6b078053fe5cf23a25cf2f027f8afed1b2e7a256d5eb298c6eb489c6c5c7b
+
+Package: lz4
+Architecture: aarch64
+Installed-Size: 312
+Maintainer: @termux
+Version: 1.11.1-1
+Homepage: https://lz4.github.io/lz4/
+Depends: liblz4 (= 1.11.1-1)
+Description: Fast LZ compression algorithm tool
+Filename: ./lz4_1.11.1-1_aarch64.deb
+Size: 102300
+MD5sum: 5d6572a158513816fd924a90610930fa
+SHA1: 1338bfcaae9fb00bfca65393206f3597a90b632d
+SHA256: 5506a03f4004bb2e14b7c63c564cdafe5fba0445c5799a3a56deb791eff3dd53
 
 Package: manpages
 Architecture: all
