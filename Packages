@@ -294,6 +294,22 @@ MD5sum: f70b7eda04cfce4b49009aebf1cf0296
 SHA1: 99ea2bee8f60adf29944dfe76a28dceb41fa02fa
 SHA256: def0e89153073a54119f1ea16b87300a23f3c8fdef72f9b8c1f82babc31e99f7
 
+Package: krb5
+Architecture: aarch64
+Installed-Size: 3960
+Maintainer: @termux
+Version: 1.22.5-1
+Homepage: https://web.mit.edu/kerberos
+Breaks: krb5-dev
+Depends: libandroid-support, libandroid-glob, libresolv-wrapper, readline, openssl, libdb
+Replaces: krb5-dev
+Description: The Kerberos network authentication system
+Filename: ./krb5_1.22.5-1_aarch64.deb
+Size: 904484
+MD5sum: 7a04ad25bf3f498847b0a02308ec3481
+SHA1: afc859ccc15860cab9f611d66b3fcd902c029d2a
+SHA256: 929db02af7a02bc1742d716157bb05657ec8ea6424f7f08a79447afeab3f0c6c
+
 Package: libasio
 Architecture: all
 Installed-Size: 7464
